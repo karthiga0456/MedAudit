@@ -1,0 +1,22 @@
+{
+  "source": "CGHS Rate List 2023 + NHA HBP 2.0 Package Rates",
+  "currency": "INR",
+  "last_updated": "2024-01-01",
+  "procedures": [
+    {"name": "Appendectomy", "cghs_rate": 8700, "ab_pmjay_cap": 8700, "private_median": 45000},
+    {"name": "Angioplasty (single vessel)", "cghs_rate": 40000, "ab_pmjay_cap": 40000, "private_median": 120000},
+    {"name": "Knee Replacement (unilateral)", "cghs_rate": 80000, "ab_pmjay_cap": 80000, "private_median": 160000},
+    {"name": "Hip Replacement", "cghs_rate": 90000, "ab_pmjay_cap": 90000, "private_median": 150000},
+    {"name": "Cataract Surgery (phaco)", "cghs_rate": 6000, "ab_pmjay_cap": 6000, "private_median": 12000},
+    {"name": "Caesarean Section", "cghs_rate": 9000, "ab_pmjay_cap": 9000, "private_median": 35000},
+    {"name": "Normal Delivery", "cghs_rate": 3000, "ab_pmjay_cap": 3000, "private_median": 18000},
+    {"name": "Cholecystectomy (lap)", "cghs_rate": 12000, "ab_pmjay_cap": 12000, "private_median": 55000},
+    {"name": "Dialysis (per session)", "cghs_rate": 1200, "ab_pmjay_cap": 1200, "private_median": 1800},
+    {"name": "MRI Scan", "cghs_rate": 3000, "ab_pmjay_cap": 3000, "private_median": 5500},
+    {"name": "CT Scan", "cghs_rate": 1500, "ab_pmjay_cap": 1500, "private_median": 3500},
+    {"name": "ECG", "cghs_rate": 150, "ab_pmjay_cap": 150, "private_median": 300},
+    {"name": "Echocardiography", "cghs_rate": 800, "ab_pmjay_cap": 800, "private_median": 1500},
+    {"name": "ICU Charges (per day)", "cghs_rate": 4000, "ab_pmjay_cap": 4000, "private_median": 8000},
+    {"name": "Ward Charges (per day)", "cghs_rate": 1500, "ab_pmjay_cap": 1500, "private_median": 2500}
+  ]
+}

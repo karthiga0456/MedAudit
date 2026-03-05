@@ -1,0 +1,8 @@
+{
+  "auc": 0.9977,
+  "precision": 1.0,
+  "recall": 0.9771,
+  "f1": 0.9884,
+  "n_estimators": 153,
+  "model_path": "models/fraud_xgb.json"
+}

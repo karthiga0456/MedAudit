@@ -1,0 +1,31 @@
+APOLLO HOSPITAL
+Indraprastha Apollo Hospitals, Mathura Road, New Delhi - 110076
+Tel: +91-11-7179-1090
+
+PATIENT BILLING STATEMENT
+==========================
+Patient Name : Rahul Sharma
+ABHA ID      : 12-3456-7890-1234
+Admission    : 12/03/2024
+Discharge    : 15/03/2024
+
+ITEMISED BILL
+-------------
+Consultation (Dr. Mehta)           1 x Rs. 2500        Rs. 2500
+ICU Charges                        3 x Rs. 12000       Rs. 36000
+MRI Scan (Brain)                   1 x Rs. 14000       Rs. 14000
+CT Scan                            1 x Rs. 8000        Rs. 8000
+Blood Test (CBC + LFT)             2 x Rs. 1500        Rs. 3000
+Medicines                          1 x Rs. 8500        Rs. 8500
+Consumables                        1 x Rs. 4500        Rs. 4500
+Nursing Charges                    3 x Rs. 2000        Rs. 6000
+Medicines                          1 x Rs. 3500        Rs. 3500
+Ward Charges                       2 x Rs. 3000        Rs. 6000
+
+                              SUBTOTAL        Rs. 92000
+                              CGST (9%)       Rs. 8280
+                              SGST (9%)       Rs. 8280
+                              GRAND TOTAL     Rs. 108560
+
+Note: Ayushman Bharat PMJAY card not presented.
+Payment due within 24 hours of discharge.

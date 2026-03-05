@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bg-base text-text-primary;
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(135deg, #0A0F1C 0%, #111827 100%);
+  }
+  * {
+    @apply border-border;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-bg-surface;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-accent-cyan/30 rounded-full hover:bg-accent-cyan/50;
+  }
+}
+
+@layer components {
+  .card-professional {
+    @apply bg-bg-surface/80 backdrop-blur-sm border border-border/50 rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300;
+  }
+  .stat-card-professional {
+    @apply card-professional p-6 hover:scale-105 transition-transform duration-200;
+  }
+  .btn-professional {
+    @apply rounded-xl font-medium transition-all duration-200 shadow-soft hover:shadow-medium;
+  }
+  .gradient-text {
+    background: linear-gradient(135deg, #06B6D4, #8B5CF6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
