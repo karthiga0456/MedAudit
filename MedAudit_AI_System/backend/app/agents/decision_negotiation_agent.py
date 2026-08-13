@@ -222,7 +222,7 @@ def _run_debate(
             "first written dispute, then insurer, then consumer forum if unresolved in 30 days."
         )
         strategy = "escalate"
-    elif final_risk >= 0.35:
+    elif final_risk >= 0.35:    
         verdict = (
             f"Some charges warrant negotiation. "
             f"Focus on the {anomaly_count} flagged item(s) and insurance claim filing. "
